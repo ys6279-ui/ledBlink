@@ -11,10 +11,14 @@ void setup() {
 }
 
 void loop() {
-  digitalWrite(ledPin, HIGH);
+for (int i=0; i<2; i++) {
+  if (digitalRead(buttonPin) = HIGH) {
+ digitalWrite(ledPin, HIGH);
   digitalWrite(ledPin2, HIGH);
   delay(500);
   digitalWrite(ledPin, LOW);
   digitalWrite(ledPin2, LOW);
   delay(500);
+  }
+}
 }
